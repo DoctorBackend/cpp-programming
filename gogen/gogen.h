@@ -21,7 +21,6 @@ bool appears_once(char** board , char ch);
 
 bool valid_solution(char** board , char** words);
 
-
 void update(char** board , char ch , Mask& mask );
 
 void neighbourhood_intersect(Mask& e, Mask& r);
