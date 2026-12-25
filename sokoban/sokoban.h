@@ -9,16 +9,12 @@
 
 #include <cstdint>
 
-/* pre-supplied function to load a level from a file */
 char **load_level(const char *filename, int &height, int &width);
 
-/* pre-supplied helper function which deallocates a dynamic 2D array */
 void deallocate_2D_array(char **array, int rows);
 
-/* pre-supplied function to print a level */
 void print_level(char **level, int height, int width);
 
-/* pre-supplied function to map a level onto an unsigned 64-bit integer */
 std::uint64_t level_hash(char **level, int height, int width);
 
 #ifdef ANIMATE_SOLUTION
