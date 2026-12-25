@@ -16,7 +16,7 @@ using namespace std;
 
 int main()
 {
-    cout << "============== Pre-supplied functions ==================" << endl << endl;
+
 
     int height, width;
 
@@ -47,7 +47,6 @@ int main()
 
     deallocate_2D_array(level, height);
 
-    cout << "====================== Question 1 ======================" << endl << endl;
 
 #ifdef SIMPLE_TEST
     {
@@ -83,7 +82,6 @@ int main()
     }
 #endif
 
-    cout << "====================== Question 2 ======================" << endl << endl;
 
 #ifdef SIMPLE_TEST
     {
@@ -138,7 +136,6 @@ int main()
     }
 #endif
 
-    cout << "====================== Question 3 ======================" << endl << endl;
 
 #ifdef SIMPLE_TEST
     {
@@ -241,7 +238,6 @@ int main()
     }
 #endif
 
-    cout << "====================== Question 4 ======================" << endl << endl;
 
 #ifdef SIMPLE_TEST
     {
@@ -331,7 +327,6 @@ int main()
     }
 #endif
 
-    cout << "======================= The End ========================" << endl << endl;
 
     return 0;
 }
