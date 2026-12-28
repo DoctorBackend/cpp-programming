@@ -135,7 +135,7 @@ int count_mines(const char* position, char mines[9][9])
 }
 
 // Converts row and column indices into a board position such as "A1".
-void get_posistion(int row, int column, char* position)
+void get_position(int row, int column, char* position)
 {
     *position = row + 'A';
     *(position + 1) = column + '1';
@@ -181,7 +181,7 @@ MoveResult make_move(const char* position, char mines[9][9],
     {
         char newposition[3];
 
-        get_posistion(row, column, newposition);
+        get_position(row, column, newposition);
 
         // Count the neighbouring mines and convert the result to a character.
         char count = count_mines(newposition, mines) + '0';
@@ -202,7 +202,7 @@ MoveResult make_move(const char* position, char mines[9][9],
                         if (row + i >= 0 && row + i < 9 &&
                             column + j >= 0 && column + j < 9)
                         {
-                            get_posistion(row + i, column + j, newposition);
+                            get_position(row + i, column + j, newposition);
 
                             // Recursive call to reveal the neighbouring square.
                             make_move(newposition, mines, revealed);
@@ -293,7 +293,7 @@ bool find_safe_move(char revealed[9][9], char move[])
             // every remaining unknown neighbour is safe to uncover.
             if (uncovered > 0 && flagged == numberdisplayedcurrently)
             {
-                get_posistion(unknownrow, unknowncolumn, movement);
+                get_position(unknownrow, unknowncolumn, movement);
 
                 strcpy(move, movement);
 
@@ -306,7 +306,7 @@ bool find_safe_move(char revealed[9][9], char move[])
             else if (uncovered > 0 &&
                      flagged + uncovered == numberdisplayedcurrently)
             {
-                get_posistion(unknownrow, unknowncolumn, movement);
+                get_position(unknownrow, unknowncolumn, movement);
 
                 // Add '*' to indicate that this move flags the square.
                 movement[2] = '*';

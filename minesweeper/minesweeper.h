@@ -8,7 +8,7 @@ void display_board(const char board[9][9]);
 void initialise_board(char board[9][9]);
 bool is_complete(char mines[9][9], char revealed[9][9]);
 int count_mines(const char* position , char mines[9][9]);
-void get_posistion(int row , int column , char* posistion);
+void get_position(int row , int column , char* posistion);
 MoveResult make_move(const char* position , char mines[9][9] , char revealed[9][9]);
 bool find_safe_move(char revealed[9][9], char move[]);
 
