@@ -398,7 +398,7 @@ int validate_route(char **map, int height, int width,
 
     // Check the final destination and retrieve its name.
 
-    if (!isalnum(map[row][column]) && !get_station_name(map[row][column], destination);)
+    if (!isalnum(map[row][column]) && !get_station_name(map[row][column], destination))
         return ERROR_ROUTE_ENDPOINT_IS_NOT_STATION;
         
     return line_changes;
