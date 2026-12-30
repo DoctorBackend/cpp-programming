@@ -46,10 +46,7 @@ int leading_zeros(const char digest[])
     for (int i = 0; i < strlen(digest); i++)
     {
         // Check that every character is a valid lowercase hexadecimal digit.
-        if (((digest[i] < 'a' || digest[i] > 'f') &&
-             !(digest[i] <= '9' && digest[i] >= '0')) ||
-            ((digest[i] > '9' || digest[i] < '0') &&
-             !(digest[i] >= 'a' && digest[i] <= 'f')))
+        if (!isxdigit(digest[i]))
         {
             return -1;
         }
